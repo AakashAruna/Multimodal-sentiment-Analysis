@@ -1,0 +1,34 @@
+# Deep Learning & Neural Networks
+torch
+torchvision
+torchaudio
+torch-geometric
+
+# Transformers & NLP
+transformers
+datasets
+accelerate
+
+# Audio & Image Processing
+librosa
+soundfile
+opencv-python
+pillow
+
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+
+# Streamlit Dashboard & Data Analysis
+streamlit
+pandas
+numpy<2
+shap
+scikit-learn
+matplotlib
+seaborn
+tqdm
+requests
+jupyter
